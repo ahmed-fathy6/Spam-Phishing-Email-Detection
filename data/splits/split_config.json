@@ -1,0 +1,16 @@
+{
+    "train_percentage": 70,
+    "validation_percentage": 15,
+    "test_percentage": 15,
+    "random_state": 42,
+    "stratified": true,
+    "stratification_column": "label",
+    "text_column": "Email Text",
+    "max_text_chars": 5000,
+    "text_cut": "first 5000 characters of each email are kept",
+    "target_column": "label",
+    "label_mapping": {
+        "Safe Email": 0,
+        "Phishing Email": 1
+    }
+}
