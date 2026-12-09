@@ -1,0 +1,81 @@
+example,group,word,weight_towards_phishing
+1,Correct - Phishing,your,2.1346101179668517e-06
+1,Correct - Phishing,less,1.5422125089297392e-06
+1,Correct - Phishing,brought,1.338658657058409e-06
+1,Correct - Phishing,ThinkGeek,1.2818735746684757e-06
+1,Correct - Phishing,24,1.2513700478211314e-06
+1,Correct - Phishing,Dont,1.2116602424618788e-06
+1,Correct - Phishing,wait,3.657560323503921e-07
+1,Correct - Phishing,Interruption,-3.5697569036025406e-07
+1,Correct - Phishing,Spamassassin,2.637941872748914e-07
+1,Correct - Phishing,the,-2.28083809449152e-07
+2,Correct - Phishing,get,2.3850962913243188e-06
+2,Correct - Phishing,99,1.7123775645085944e-06
+2,Correct - Phishing,on,1.627671897263859e-06
+2,Correct - Phishing,more,1.6262554953034492e-06
+2,Correct - Phishing,2,1.5597103998119154e-06
+2,Correct - Phishing,online,1.3921364775138621e-06
+2,Correct - Phishing,you,1.3808179213766689e-06
+2,Correct - Phishing,off,1.380518685922612e-06
+2,Correct - Phishing,drugs,1.2221446623283165e-06
+2,Correct - Phishing,wasting,-8.232436018088597e-07
+3,Correct - Safe,s,-0.05232158389234581
+3,Correct - Safe,is,-0.04362282726870612
+3,Correct - Safe,correct,-0.03410075219812487
+3,Correct - Safe,need,0.02514979095786215
+3,Correct - Safe,gone,-0.024075187815626613
+3,Correct - Safe,tw,-0.01979066927460893
+3,Correct - Safe,equipment,-0.012524727043325544
+3,Correct - Safe,in,0.009283393419673842
+3,Correct - Safe,chanley,-0.0033152748623813334
+3,Correct - Safe,schoolcraft,-0.0025468237694429292
+4,Correct - Safe,names,-0.01503846393580465
+4,Correct - Safe,with,-0.01463477307148853
+4,Correct - Safe,gibner,-0.012204119193079354
+4,Correct - Safe,we,-0.009071641002980815
+4,Correct - Safe,about,0.007044837089809796
+4,Correct - Safe,have,0.006587179993613065
+4,Correct - Safe,is,0.004827884281115404
+4,Correct - Safe,each,-0.0020076389546326927
+4,Correct - Safe,and,0.001301019345644601
+4,Correct - Safe,any,-0.0012755641245030765
+5,False Positive (safe predicted as phishing),hot,0.00020376910359492443
+5,False Positive (safe predicted as phishing),er,-0.00018593968451976312
+5,False Positive (safe predicted as phishing),gesheft,0.00014481481650764874
+5,False Positive (safe predicted as phishing),fregn,-0.00013118581511776926
+5,False Positive (safe predicted as phishing),that,-0.00012437729524538362
+5,False Positive (safe predicted as phishing),is,-0.00012035944720785726
+5,False Positive (safe predicted as phishing),aint,-0.00011773476934871799
+5,False Positive (safe predicted as phishing),bay,0.00010340108334165563
+5,False Positive (safe predicted as phishing),nutin,7.818748862342625e-05
+5,False Positive (safe predicted as phishing),vus,6.087926528617995e-05
+6,False Positive (safe predicted as phishing),doc,-0.021688598680674354
+6,False Positive (safe predicted as phishing),free,0.021027834207812315
+6,False Positive (safe predicted as phishing),e,0.01777854991906162
+6,False Positive (safe predicted as phishing),jclres,-0.01582670312917629
+6,False Positive (safe predicted as phishing),private,0.01561811734934348
+6,False Positive (safe predicted as phishing),profile,-0.015558571010737644
+6,False Positive (safe predicted as phishing),share,0.014862570153567758
+6,False Positive (safe predicted as phishing),about,0.014702495897430822
+6,False Positive (safe predicted as phishing),your,0.012963218009878815
+6,False Positive (safe predicted as phishing),http,0.011645888113721525
+7,False Negative (phishing predicted as safe),jeanie,-0.3333477935834757
+7,False Negative (phishing predicted as safe),tortricidpeel,0.17094650754226043
+7,False Negative (phishing predicted as safe),manning,-0.16400461031868693
+7,False Negative (phishing predicted as safe),775,-0.15457507870011156
+7,False Negative (phishing predicted as safe),bqlo,0.13808911383072545
+7,False Negative (phishing predicted as safe),qhc,0.11476897525255837
+7,False Negative (phishing predicted as safe),bryce,-0.08271146833395226
+7,False Negative (phishing predicted as safe),http,-0.07234748704721851
+7,False Negative (phishing predicted as safe),net,0.04645096749312728
+7,False Negative (phishing predicted as safe),bedraggle,-0.025144612261504436
+8,False Negative (phishing predicted as safe),workshop,-0.6675074924779189
+8,False Negative (phishing predicted as safe),and,-0.16728835854575863
+8,False Negative (phishing predicted as safe),poppymail,-0.12129481374935024
+8,False Negative (phishing predicted as safe),com,0.09985488378840927
+8,False Negative (phishing predicted as safe),to,-0.09558833969473951
+8,False Negative (phishing predicted as safe),é,-0.09229088354583086
+8,False Negative (phishing predicted as safe),âåðàíõâ,-0.06013681511355419
+8,False Negative (phishing predicted as safe),management,-0.0597610309849501
+8,False Negative (phishing predicted as safe),unsubscript,0.04837273259004886
+8,False Negative (phishing predicted as safe),unsubemail,0.04382213047284188

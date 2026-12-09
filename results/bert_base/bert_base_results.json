@@ -1,0 +1,70 @@
+{
+    "model_name": "BERT-base",
+    "model_checkpoint": "google-bert/bert-base-uncased",
+    "validation": {
+        "accuracy": 0.9881859756097561,
+        "precision": 0.9916839916839917,
+        "recall": 0.9764585465711362,
+        "f1_score": 0.9840123775141826,
+        "confusion_matrix": [
+            [
+                1639,
+                8
+            ],
+            [
+                23,
+                954
+            ]
+        ]
+    },
+    "test": {
+        "accuracy": 0.9851371951219512,
+        "precision": 0.9825102880658436,
+        "recall": 0.977482088024565,
+        "f1_score": 0.9799897383273474,
+        "confusion_matrix": [
+            [
+                1630,
+                17
+            ],
+            [
+                22,
+                955
+            ]
+        ]
+    },
+    "training_time_sec": 1208.3983919620514,
+    "validation_inference_time_sec": 20.870541669999966,
+    "validation_avg_inference_time_ms": 7.953712526676816,
+    "test_inference_time_sec": 20.61126408300015,
+    "test_avg_inference_time_ms": 7.854902470655547,
+    "model_size_mb": 418.3546562194824,
+    "training_settings": {
+        "epochs": 3,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "warmup_steps": 230,
+        "train_batch_size": 4,
+        "eval_batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "effective_batch_size": 16,
+        "fp16": true,
+        "seed": 42,
+        "data_seed": 42
+    },
+    "max_length": 512,
+    "truncation_strategy": "Head-Tail",
+    "training_samples": 12243,
+    "validation_samples": 2624,
+    "test_samples": 2624,
+    "training_truncated_emails": 2935,
+    "validation_truncated_emails": 614,
+    "test_truncated_emails": 623,
+    "best_epoch": 3,
+    "best_validation_f1": 0.9840123775141826,
+    "total_parameters": 109483778,
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "test_split_used_for_training_or_checkpoint_selection": false,
+    "test_used_for_cross_model_comparison": true
+}

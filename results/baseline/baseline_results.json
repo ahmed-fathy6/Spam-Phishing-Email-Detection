@@ -1,0 +1,45 @@
+{
+    "model_name": "TF-IDF + Logistic Regression",
+    "validation": {
+        "accuracy": 0.9759908536585366,
+        "precision": 0.9861702127659574,
+        "recall": 0.9488229273285568,
+        "f1_score": 0.9671361502347418,
+        "confusion_matrix": [
+            [
+                1634,
+                13
+            ],
+            [
+                50,
+                927
+            ]
+        ]
+    },
+    "test": {
+        "accuracy": 0.975609756097561,
+        "precision": 0.9730569948186528,
+        "recall": 0.9611054247697032,
+        "f1_score": 0.9670442842430484,
+        "confusion_matrix": [
+            [
+                1621,
+                26
+            ],
+            [
+                38,
+                939
+            ]
+        ]
+    },
+    "training_time_sec": 12.076019385000109,
+    "inference_time_sec": 1.0263738809999268,
+    "avg_inference_time_ms": 0.39114858269814284,
+    "model_size_mb": 2.249774932861328,
+    "measurement_notes": {
+        "inference": "End-to-end sklearn Pipeline prediction time on the full test split; includes TF-IDF transformation and Logistic Regression prediction.",
+        "model_size": "Size of the saved Joblib pipeline file in models/baseline/best_model/.",
+        "training": "Time spent fitting the TF-IDF + Logistic Regression pipeline on the training split only.",
+        "runtime_environment": "Google Colab"
+    }
+}

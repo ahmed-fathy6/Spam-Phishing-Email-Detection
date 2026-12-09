@@ -1,0 +1,71 @@
+{
+    "model_name": "DeBERTa",
+    "model_checkpoint": "microsoft/deberta-v3-base",
+    "validation": {
+        "accuracy": 0.9889481707317073,
+        "precision": 0.9876543209876543,
+        "recall": 0.9825997952917093,
+        "f1_score": 0.9851205746536685,
+        "confusion_matrix": [
+            [
+                1635,
+                12
+            ],
+            [
+                17,
+                960
+            ]
+        ]
+    },
+    "test": {
+        "accuracy": 0.9900914634146342,
+        "precision": 0.9817629179331308,
+        "recall": 0.9918116683725691,
+        "f1_score": 0.9867617107942973,
+        "confusion_matrix": [
+            [
+                1629,
+                18
+            ],
+            [
+                8,
+                969
+            ]
+        ]
+    },
+    "training_time_sec": 2521.884876575,
+    "validation_inference_time_sec": 54.623681632999705,
+    "validation_avg_inference_time_ms": 20.8169518418444,
+    "test_inference_time_sec": 53.94341982700007,
+    "test_avg_inference_time_ms": 20.557705726753078,
+    "model_size_mb": 711.5042037963867,
+    "training_settings": {
+        "num_train_epochs": 3,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "warmup_steps": 230,
+        "per_device_train_batch_size": 4,
+        "per_device_eval_batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "effective_batch_size": 16,
+        "fp16": true,
+        "seed": 42,
+        "data_seed": 42,
+        "evaluation_strategy": "epoch",
+        "save_strategy": "epoch",
+        "metric_for_best_model": "f1"
+    },
+    "max_length": 512,
+    "truncation_strategy": "Head-Tail",
+    "training_samples": 12243,
+    "validation_samples": 2624,
+    "test_samples": 2624,
+    "training_truncated_emails": 2839,
+    "validation_truncated_emails": 593,
+    "test_truncated_emails": 599,
+    "best_epoch": 2,
+    "best_validation_f1": 0.9851205746536685,
+    "inference_timing_method": "Trainer.predict elapsed wall-clock time on the full split; average milliseconds per email = elapsed seconds / number of emails * 1000.",
+    "test_split_used_for_training_or_checkpoint_selection": false,
+    "test_used_for_cross_model_comparison": true
+}

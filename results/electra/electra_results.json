@@ -1,0 +1,67 @@
+{
+    "model_name": "ELECTRA-base",
+    "model_checkpoint": "google/electra-base-discriminator",
+    "validation": {
+        "accuracy": 0.9862804878048781,
+        "precision": 0.984552008238929,
+        "recall": 0.9785056294779939,
+        "f1_score": 0.9815195071868583,
+        "confusion_matrix": [
+            [
+                1632,
+                15
+            ],
+            [
+                21,
+                956
+            ]
+        ]
+    },
+    "test": {
+        "accuracy": 0.9878048780487805,
+        "precision": 0.9806714140386572,
+        "recall": 0.9866939611054247,
+        "f1_score": 0.9836734693877551,
+        "confusion_matrix": [
+            [
+                1628,
+                19
+            ],
+            [
+                13,
+                964
+            ]
+        ]
+    },
+    "training_time_sec": 1161.8508110046387,
+    "validation_inference_time_sec": 21.530872615000135,
+    "validation_avg_inference_time_ms": 8.2053630392531,
+    "test_inference_time_sec": 21.46446829799993,
+    "test_avg_inference_time_ms": 8.18005651600607,
+    "model_size_mb": 418.3552303314209,
+    "training_settings": {
+        "epochs": 3,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "warmup_steps": 230,
+        "train_batch_size": 4,
+        "eval_batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "effective_batch_size": 16,
+        "fp16": true,
+        "random_seed": 42,
+        "data_seed": 42
+    },
+    "max_length": 512,
+    "truncation_strategy": "Head-Tail",
+    "training_samples": 12243,
+    "validation_samples": 2624,
+    "test_samples": 2624,
+    "training_truncated_emails": 2935,
+    "validation_truncated_emails": 614,
+    "test_truncated_emails": 623,
+    "best_epoch": 3,
+    "best_validation_f1": 0.9815195071868583,
+    "test_split_used_for_training_or_checkpoint_selection": false,
+    "test_used_for_cross_model_comparison": true
+}

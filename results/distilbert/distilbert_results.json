@@ -1,0 +1,68 @@
+{
+    "model_name": "DistilBERT",
+    "model_checkpoint": "distilbert/distilbert-base-uncased",
+    "validation": {
+        "accuracy": 0.9858993902439024,
+        "precision": 0.9906054279749478,
+        "recall": 0.9713408393039918,
+        "f1_score": 0.9808785529715762,
+        "confusion_matrix": [
+            [
+                1638,
+                9
+            ],
+            [
+                28,
+                949
+            ]
+        ]
+    },
+    "training_time_sec": 700.846746687,
+    "validation_inference_time_sec": 13.972087125999906,
+    "validation_avg_inference_time_ms": 5.324728325457281,
+    "model_size_mb": 256.1096534729004,
+    "training_settings": {
+        "epochs": 3,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "warmup_steps": 230,
+        "train_batch_size": 4,
+        "eval_batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "effective_train_batch_size": 16,
+        "fp16": true,
+        "random_seed": 42,
+        "data_seed": 42
+    },
+    "max_length": 512,
+    "truncation_strategy": "Head-Tail",
+    "training_samples": 12243,
+    "validation_samples": 2624,
+    "training_truncated_emails": 2935,
+    "validation_truncated_emails": 614,
+    "best_epoch": 3,
+    "best_validation_f1": 0.9808785529715762,
+    "inference_timing_method": "Trainer.predict elapsed wall-clock time on the full split; average milliseconds per email = elapsed seconds / number of emails * 1000. Hardware: see runtime/GPU information printed above.",
+    "test_split_used_for_training_or_checkpoint_selection": false,
+    "test_used_for_cross_model_comparison": true,
+    "test": {
+        "accuracy": 0.9839939024390244,
+        "precision": 0.9794871794871794,
+        "recall": 0.977482088024565,
+        "f1_score": 0.9784836065573771,
+        "confusion_matrix": [
+            [
+                1627,
+                20
+            ],
+            [
+                22,
+                955
+            ]
+        ]
+    },
+    "inference_time_sec": 12.652009476000103,
+    "avg_inference_time_ms": 4.821649952743941,
+    "test_samples": 2624,
+    "test_truncated_emails": 623
+}

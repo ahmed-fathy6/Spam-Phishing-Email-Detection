@@ -1,0 +1,3 @@
+Model,Set,Accuracy,Precision,Recall,F1-Score
+DeBERTa,Validation,0.9889,0.9877,0.9826,0.9851
+DeBERTa,Test,0.9901,0.9818,0.9918,0.9868

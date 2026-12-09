@@ -1,0 +1,77 @@
+{
+    "model_name": "RoBERTa-base",
+    "model_checkpoint": "roberta-base",
+    "validation": {
+        "accuracy": 0.9919969512195121,
+        "precision": 0.994824016563147,
+        "recall": 0.9836233367451381,
+        "f1_score": 0.9891919711785898,
+        "confusion_matrix": [
+            [
+                1642,
+                5
+            ],
+            [
+                16,
+                961
+            ]
+        ]
+    },
+    "test": {
+        "accuracy": 0.9885670731707317,
+        "precision": 0.9807106598984772,
+        "recall": 0.9887410440122825,
+        "f1_score": 0.9847094801223242,
+        "confusion_matrix": [
+            [
+                1628,
+                19
+            ],
+            [
+                11,
+                966
+            ]
+        ]
+    },
+    "training_time_sec": 1159.757598529,
+    "validation_inference_time_sec": 19.487647565001453,
+    "validation_avg_inference_time_ms": 7.426694956174335,
+    "test_inference_time_sec": 19.407889968999825,
+    "test_avg_inference_time_ms": 7.396299530868836,
+    "model_size_mb": 478.9143171310425,
+    "total_parameters": 124647170,
+    "training_settings": {
+        "epochs": 3,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "warmup_steps": 230,
+        "train_batch_size": 4,
+        "eval_batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "effective_train_batch_size": 16,
+        "fp16": true,
+        "random_seed": 42,
+        "data_seed": 42
+    },
+    "max_length": 512,
+    "truncation_strategy": "Head-Tail",
+    "training_samples": 12243,
+    "validation_samples": 2624,
+    "test_samples": 2624,
+    "training_truncated_emails": 3011,
+    "validation_truncated_emails": 626,
+    "test_truncated_emails": 632,
+    "best_epoch": 3,
+    "best_validation_f1": 0.9891919711785898,
+    "inference_timing_method": "Forward-pass wall-clock time for the full split in batches of 8; GPU synchronization is used when running on CUDA. Tokenization is excluded.",
+    "test_split_used_for_training_or_checkpoint_selection": false,
+    "test_used_for_cross_model_comparison": true,
+    "hardware": {
+        "device": "Tesla T4",
+        "fp16_used": true,
+        "environment": "Google Colab",
+        "python": "3.13.16",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.24.1"
+    }
+}

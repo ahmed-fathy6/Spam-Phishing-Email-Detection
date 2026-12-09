@@ -1,0 +1,75 @@
+{
+  "model_name": "MiniLM-L12-H384",
+  "model_checkpoint": "microsoft/MiniLM-L12-H384-uncased",
+  "validation": {
+    "accuracy": 0.9824695121951219,
+    "precision": 0.9774358974358974,
+    "recall": 0.9754350051177073,
+    "f1_score": 0.9764344262295082,
+    "confusion_matrix": [
+      [
+        1625,
+        22
+      ],
+      [
+        24,
+        953
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.9866615853658537,
+    "precision": 0.9767206477732794,
+    "recall": 0.9877175025588536,
+    "f1_score": 0.9821882951653944,
+    "confusion_matrix": [
+      [
+        1624,
+        23
+      ],
+      [
+        12,
+        965
+      ]
+    ]
+  },
+  "training_time_sec": 542.5048956999999,
+  "validation_inference_time_sec": 9.682974859001433,
+  "validation_avg_inference_time_ms": 3.690158101753595,
+  "test_inference_time_sec": 9.251764974000707,
+  "test_avg_inference_time_ms": 3.525825066311245,
+  "model_size_mb": 127.28853702545166,
+  "total_parameters": 33360770,
+  "training_settings": {
+    "num_train_epochs": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_steps": 230,
+    "per_device_train_batch_size": 4,
+    "per_device_eval_batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 16,
+    "fp16": true,
+    "seed": 42,
+    "data_seed": 42
+  },
+  "max_length": 512,
+  "truncation_strategy": "Head-Tail",
+  "training_samples": 12243,
+  "validation_samples": 2624,
+  "test_samples": 2624,
+  "training_truncated_emails": 2935,
+  "validation_truncated_emails": 614,
+  "test_truncated_emails": 623,
+  "best_epoch": 3,
+  "best_validation_f1": 0.9764344262295082,
+  "test_split_used_for_training_or_checkpoint_selection": false,
+  "test_used_for_cross_model_comparison": true,
+  "hardware": {
+    "device": "Tesla T4",
+    "environment": "Google Colab",
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1"
+  }
+}

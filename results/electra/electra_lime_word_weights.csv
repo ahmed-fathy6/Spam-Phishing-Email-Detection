@@ -1,0 +1,81 @@
+example,group,word,weight_towards_phishing
+1,Correct - Phishing,anti,2.2438334022665433e-06
+1,Correct - Phishing,trial,1.8844334322369887e-06
+1,Correct - Phishing,g,1.786744490726406e-06
+1,Correct - Phishing,41,1.7054831672386414e-06
+1,Correct - Phishing,biz,1.653927095667366e-06
+1,Correct - Phishing,you,1.5768865943216546e-06
+1,Correct - Phishing,info,1.4645031181612137e-06
+1,Correct - Phishing,confirmation,-8.446528259234966e-07
+1,Correct - Phishing,oo,-5.239989239566063e-07
+1,Correct - Phishing,to,-4.032935766329338e-07
+2,Correct - Phishing,softwares,8.586021201024708e-07
+2,Correct - Phishing,professional,8.348107258739523e-07
+2,Correct - Phishing,pro,8.029552577160262e-07
+2,Correct - Phishing,five,7.024621150266333e-07
+2,Correct - Phishing,till,6.980074305261947e-07
+2,Correct - Phishing,95,2.2438854057990465e-07
+2,Correct - Phishing,nero,1.8079790507485553e-07
+2,Correct - Phishing,siteguaaranteed,1.691157956178011e-07
+2,Correct - Phishing,file,9.153900714930168e-08
+2,Correct - Phishing,macrmedia,-7.610218488769572e-08
+3,Correct - Safe,enron,-0.008280891370193182
+3,Correct - Safe,and,-0.007740356305381285
+3,Correct - Safe,locations,-0.007564155659361086
+3,Correct - Safe,attached,-0.00704380508489701
+3,Correct - Safe,australia,-0.00692130782556723
+3,Correct - Safe,included,0.005941678354315325
+3,Correct - Safe,to,-0.005259104048806787
+3,Correct - Safe,offices,0.003214237492625177
+3,Correct - Safe,that,0.002228985475208744
+3,Correct - Safe,made,0.0016654634666272705
+4,Correct - Safe,in,-0.042644822955739556
+4,Correct - Safe,enrononline,-0.04015980900166562
+4,Correct - Safe,input,-0.03680218712857262
+4,Correct - Safe,plans,-0.030011862671045466
+4,Correct - Safe,that,-0.02677181921038118
+4,Correct - Safe,our,0.024717649458038254
+4,Correct - Safe,you,0.018305001788364222
+4,Correct - Safe,meet,0.015616178212984477
+4,Correct - Safe,while,0.013524067030956528
+4,Correct - Safe,it,9.188583236828484e-05
+5,False Positive (safe predicted as phishing),you,0.5531494031249046
+5,False Positive (safe predicted as phishing),that,-0.1347232911445461
+5,False Positive (safe predicted as phishing),t,-0.11714142433560297
+5,False Positive (safe predicted as phishing),known,-0.11411811280602621
+5,False Positive (safe predicted as phishing),http,0.09307166940493668
+5,False Positive (safe predicted as phishing),easy,0.07547572668979566
+5,False Positive (safe predicted as phishing),It,0.07469661859956504
+5,False Positive (safe predicted as phishing),anagrammy,-0.07093643322263062
+5,False Positive (safe predicted as phishing),are,-0.07010107898165614
+5,False Positive (safe predicted as phishing),listinfo,-0.05981673746181892
+6,False Positive (safe predicted as phishing),my,0.039556448137818265
+6,False Positive (safe predicted as phishing),your,0.03659976815918395
+6,False Positive (safe predicted as phishing),life,-0.03437549188887814
+6,False Positive (safe predicted as phishing),50,0.022070709282261014
+6,False Positive (safe predicted as phishing),very,-0.021467112491860674
+6,False Positive (safe predicted as phishing),go,0.019924307136735923
+6,False Positive (safe predicted as phishing),live,0.01544134853248903
+6,False Positive (safe predicted as phishing),answering,0.012445626369445427
+6,False Positive (safe predicted as phishing),much,-0.010454170530815952
+6,False Positive (safe predicted as phishing),the,0.0048474611807415875
+7,False Negative (phishing predicted as safe),i,-0.29832031772475626
+7,False Negative (phishing predicted as safe),carl,-0.15687189588360406
+7,False Negative (phishing predicted as safe),make,-0.14226132248873638
+7,False Negative (phishing predicted as safe),universe,-0.13366997195691743
+7,False Negative (phishing predicted as safe),you,0.1299472693048875
+7,False Negative (phishing predicted as safe),where,-0.11906865628235745
+7,False Negative (phishing predicted as safe),am,-0.11837779652853216
+7,False Negative (phishing predicted as safe),there,-0.11766245949847326
+7,False Negative (phishing predicted as safe),1919,0.10241372249273537
+7,False Negative (phishing predicted as safe),salinger,-0.08724187482352361
+8,False Negative (phishing predicted as safe),whittaker,-0.08215218127149052
+8,False Negative (phishing predicted as safe),bryce,-0.07361509658539385
+8,False Negative (phishing predicted as safe),jeanie,-0.07077359031939852
+8,False Negative (phishing predicted as safe),manning,-0.07066028627787727
+8,False Negative (phishing predicted as safe),775,-0.04220570802112759
+8,False Negative (phishing predicted as safe),qhc,0.03275090671980337
+8,False Negative (phishing predicted as safe),http,-0.0231157838639322
+8,False Negative (phishing predicted as safe),23,0.01507462250186989
+8,False Negative (phishing predicted as safe),bqlo,0.01152788058023189
+8,False Negative (phishing predicted as safe),tortricidpeel,0.006086650432688899

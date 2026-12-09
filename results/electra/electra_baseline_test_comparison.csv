@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1,Train time (s),ms / email,Size (MB),F1 gap vs baseline
+TF-IDF + Logistic Regression,0.9756,0.9731,0.9611,0.967,9.0938,0.2933,2.2498,0.0
+ELECTRA-base,0.9878,0.9807,0.9867,0.9837,1161.8508,8.1801,418.3552,0.016700000000000048
